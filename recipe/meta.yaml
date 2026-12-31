@@ -1,14 +1,14 @@
 {% set python_min = "3.12" %}
 {% set name = "scikit-package" %}
-{% set version = "0.3.1" %}
+{% set version = "0.4.1" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/s/scikit_package/scikit_package-{{ version }}.tar.gz
-  sha256: 5f5e15636fa5f6131bf8c148f0d8c67b0f55cf8ed340a871f66b41ec6062ac4c
+  url: https://files.pythonhosted.org/packages/source/s/scikit_package/scikit_package-{{ version }}.tar.gz
+  sha256: 892b6d6a2b365e855c55815818ff4d0a3427710aec42fca879a8c723b2f8c074
 
 build:
   noarch: python
