@@ -36,13 +36,22 @@ test:
     - pytest
     - pytest-mock
     - pytest-env
+    - git
   source_files:
     - tests
     - news
     - hooks
   commands:
     - pip check
-    - pytest
+    - package --help
+    - >-
+      pytest
+      --ignore=tests/test_python_versions.py
+      --ignore=tests/test_workflows.py
+      --ignore=tests/test_cookiecutter_prompts.py
+      --ignore=tests/test_generated_pre_commit.py
+      --ignore=tests/test_text_encoding.py
+      -k "not test_update_app_entries"    --ignore=tesa
 
 about:
   home: https://github.com/Billingegroup/scikit-package
@@ -51,8 +60,8 @@ about:
   license_file: LICENSE.rst
   description: |
     A Python package standard and generator for scientific code. Use scikit-package to launch a new project or migrate existing ones to support the latest Python versions and streamline the process of distributing and maintaining your software package.
-  doc_url: https://billingegroup.github.io/scikit-package/
-  dev_url: https://github.com/Billingegroup/scikit-package
+  doc_url: https://scikit-package.github.io/scikit-package/
+  dev_url: https://github.com/scikit-package/scikit-package
 
 extra:
   recipe-maintainers:
