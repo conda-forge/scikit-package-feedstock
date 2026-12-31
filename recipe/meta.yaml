@@ -1,4 +1,4 @@
-{% set python_min = "3.12" %}
+{% set python_min = "3.13" %}
 {% set name = "scikit-package" %}
 {% set version = "0.4.1" %}
 
@@ -20,7 +20,7 @@ build:
 requirements:
   host:
     - python {{ python_min }}
-    - setuptools
+    - setuptools >=77.0
     - setuptools-git-versioning >=2.0
     - pip
   run:
@@ -28,7 +28,6 @@ requirements:
     - cookiecutter
     - click
     - packaging
-    - diffpy.utils
 
 test:
   requires:
